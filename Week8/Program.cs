@@ -17,9 +17,7 @@ class Program
         }
         
         Console.WriteLine($"Total size before GC: {container.GetTotalSize()} bytes");
-// TODO: call GC.Collect()
         
-
         GC.Collect();
         Console.WriteLine("GC.Collect() was called.");
         Console.WriteLine($"Total size after GC: {container.GetTotalSize()} bytes");
