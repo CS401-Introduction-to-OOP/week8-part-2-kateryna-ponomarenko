@@ -11,12 +11,12 @@ public class DataContainer<T> where T : DataItem
 
     public long GetTotalSize()
     {
-        long all = new();
+        long total = new();
         foreach(T items in _items)
         {
-            all += items.GetSize();
+            total += items.GetSize();
         }
 
-        return all;
+        return total;
     }
 }
