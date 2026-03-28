@@ -1,8 +1,8 @@
 namespace Week8;
 
-public class FilleResourse : Resource, IDisposable
+public class FileResourse : Resource, IDisposable
 {
-    public FilleResourse(string name, bool isOpen) : base(name, isOpen)
+    public FileResourse(string name, bool isOpen) : base(name, isOpen)
     {
     }
 
