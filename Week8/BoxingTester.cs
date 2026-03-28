@@ -6,9 +6,9 @@ public static class BoxingTester
     {
         int a = 10;
 //1
-        object box = a;
+        object box = a;// copy object a in heap
 //2
-        int unbox = (int)box;
+        int unbox = (int)box;// take it back and copy in stack(int)
 //3
         Console.WriteLine($"original - {a}");
         Console.WriteLine($"unBoxed - {unbox}");
