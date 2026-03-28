@@ -6,9 +6,9 @@ public static class BoxingTester
     {
         int a = 10;
 //1
-        object obj = a;
+        object box = a;
 //2
-        int unbox = 0;
+        int unbox = (int)box;
 //3
         Console.WriteLine($"original - {a}");
         Console.WriteLine($"unBoxed - {unbox}");
